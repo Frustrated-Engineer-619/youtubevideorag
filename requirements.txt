@@ -1,0 +1,35 @@
+#=================================
+# Core Langchain Component
+#=================================
+langchain
+langchain-classic
+langchain-core
+langchain-text-splitters
+
+#===================================
+# LLM and embedding model
+#===================================
+langchain-openai
+openai
+tiktoken
+
+# ==========================================
+# Document Loaders
+# ==========================================
+pypdf
+beautifulsoup4
+youtube-transcript-api
+
+
+#==================================
+# Environment and Utilities
+#==================================
+python-dotenv
+
+# ==========================================
+# Vector Databases
+# ==========================================
+langchain-community
+faiss-cpu
+chromadb
+langchain-chroma
